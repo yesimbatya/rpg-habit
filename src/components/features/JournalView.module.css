@@ -1,0 +1,90 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+}
+
+.newEntry {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.moodSelector {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.moodLabel {
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  color: var(--text-dim);
+  letter-spacing: 0.1em;
+}
+
+.moodButton {
+  background: var(--bg-dark);
+  border: 1px solid var(--border-dim);
+  padding: var(--spacing-sm) var(--spacing-md);
+  font-size: var(--text-lg);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  opacity: 0.5;
+}
+
+.moodButton:hover {
+  border-color: var(--border-gold);
+  opacity: 0.8;
+}
+
+.moodButton.selected {
+  border-color: var(--border-gold);
+  background: rgba(212, 175, 55, 0.1);
+  opacity: 1;
+}
+
+.entries {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.entry {
+  animation: fadeIn 0.3s ease;
+}
+
+.entryHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-md);
+}
+
+.entryDate {
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  color: var(--text-gold);
+  letter-spacing: 0.1em;
+}
+
+.entryMood {
+  font-size: var(--text-xl);
+}
+
+.entryContent {
+  color: var(--text-cream);
+  line-height: 1.7;
+  margin: 0;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

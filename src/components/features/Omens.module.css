@@ -1,0 +1,85 @@
+.container {
+  flex: 1;
+}
+
+.count {
+  font-family: var(--font-mono);
+  font-size: var(--text-md);
+  color: var(--accent-orange);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.omen {
+  appearance: none;
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+  border: none;
+  border-left: 3px solid;
+  background: var(--bg-overlay);
+  cursor: pointer;
+  transition: opacity var(--transition-normal);
+}
+
+.omen:hover {
+  opacity: 0.8;
+}
+
+/* Type variants */
+.warning {
+  border-left-color: var(--accent-orange);
+  background: rgba(201, 122, 44, 0.05);
+}
+
+.danger {
+  border-left-color: var(--accent-red);
+  background: rgba(159, 74, 74, 0.05);
+}
+
+.success {
+  border-left-color: var(--accent-green);
+  background: rgba(74, 159, 74, 0.05);
+}
+
+.info {
+  border-left-color: var(--accent-blue);
+  background: rgba(74, 122, 159, 0.05);
+}
+
+.icon {
+  font-size: var(--text-base);
+  margin-top: 0.1rem;
+  flex-shrink: 0;
+}
+
+.warning .icon {
+  color: var(--accent-orange);
+}
+
+.danger .icon {
+  color: var(--accent-red);
+}
+
+.success .icon {
+  color: var(--accent-green);
+}
+
+.info .icon {
+  color: var(--accent-blue);
+}
+
+.text {
+  font-size: var(--text-base);
+  color: var(--text-cream);
+  line-height: 1.4;
+}

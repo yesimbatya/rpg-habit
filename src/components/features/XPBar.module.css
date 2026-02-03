@@ -1,0 +1,105 @@
+.container {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+  padding: var(--spacing-md) var(--spacing-2xl);
+  background: var(--bg-card);
+  border-bottom: 1px solid var(--border-dim);
+}
+
+.levelBadge {
+  width: 48px;
+  height: 48px;
+  border: 2px solid var(--text-gold);
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.2) 0%, rgba(212, 175, 55, 0.05) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.levelBadge::before {
+  content: '';
+  position: absolute;
+  inset: 3px;
+  border: 1px solid var(--border-gold);
+  opacity: 0.5;
+}
+
+.levelNumber {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--text-gold);
+  text-shadow: 0 0 10px var(--glow-gold);
+}
+
+.xpInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  letter-spacing: 0.1em;
+  color: var(--text-gold);
+  text-transform: uppercase;
+}
+
+.xpText {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-dim);
+}
+
+.streak {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--spacing-sm) var(--spacing-md);
+  background: linear-gradient(135deg, rgba(255, 100, 50, 0.15) 0%, rgba(255, 50, 50, 0.05) 100%);
+  border: 1px solid rgba(255, 100, 50, 0.3);
+  animation: fireGlow 2s infinite;
+}
+
+.streakIcon {
+  font-size: var(--text-lg);
+  animation: flicker 0.5s infinite alternate;
+}
+
+.streakCount {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: #ff6432;
+}
+
+@keyframes fireGlow {
+  0%, 100% {
+    box-shadow: 0 0 10px rgba(255, 100, 50, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(255, 100, 50, 0.5);
+  }
+}
+
+@keyframes flicker {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0.8;
+    transform: scale(1.1);
+  }
+}

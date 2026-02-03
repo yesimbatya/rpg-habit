@@ -1,0 +1,219 @@
+.container {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.progress {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--text-dim);
+}
+
+.weekTheme {
+  font-style: italic;
+  color: var(--text-dim);
+  font-size: var(--text-md);
+  text-align: center;
+  margin-bottom: var(--spacing-lg);
+}
+
+/* Main Quest */
+.mainQuest {
+  margin-bottom: var(--spacing-xl);
+}
+
+.questTypeHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-sm);
+}
+
+.questTypeLabel {
+  font-family: var(--font-display);
+  font-size: var(--text-xs);
+  letter-spacing: 0.15em;
+  color: var(--text-gold);
+}
+
+.questTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 600;
+  color: var(--text-cream);
+  margin: 0 0 var(--spacing-md) 0;
+}
+
+.questDescription {
+  font-size: var(--text-md);
+  color: var(--text-dim);
+  margin: 0 0 var(--spacing-lg) 0;
+  line-height: 1.6;
+}
+
+/* Objectives */
+.objectives {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.objective {
+  appearance: none;
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-sm);
+  background: var(--bg-overlay);
+  border: none;
+  border-left: 2px solid var(--border-dim);
+  cursor: pointer;
+  transition: all var(--transition-normal);
+}
+
+.objective:hover {
+  background: rgba(212, 175, 55, 0.05);
+  border-left-color: var(--border-gold);
+}
+
+.objective.completed {
+  opacity: 0.5;
+}
+
+.checkbox {
+  width: 16px;
+  height: 16px;
+  border: 1px solid var(--border-gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-xs);
+  color: var(--text-gold);
+  flex-shrink: 0;
+}
+
+.objective.completed .checkbox {
+  background: var(--text-gold);
+  color: var(--bg-dark);
+}
+
+.objectiveText {
+  font-size: var(--text-md);
+  color: var(--text-cream);
+}
+
+.objective.completed .objectiveText {
+  text-decoration: line-through;
+  color: var(--text-dim);
+}
+
+/* Side Quests */
+.sideQuestsHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: var(--spacing-xl) 0 var(--spacing-md);
+}
+
+.sideQuestsLabel {
+  font-family: var(--font-display);
+  font-size: var(--text-xs);
+  letter-spacing: 0.15em;
+  color: var(--text-dim);
+}
+
+.sideQuestActions {
+  display: flex;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-md);
+}
+
+.questCompleted {
+  opacity: 0.5;
+}
+
+.emptyMessage {
+  color: var(--text-dim);
+  font-style: italic;
+  text-align: center;
+  padding: var(--spacing-xl);
+  margin: 0;
+}
+
+.sideQuests {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.sideQuest {
+  padding: var(--spacing-lg);
+  border: 1px solid var(--border-dim);
+  background: var(--bg-overlay);
+}
+
+.sideQuestHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--spacing-sm);
+}
+
+.sideQuestTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  color: var(--text-cream);
+}
+
+.sideQuestDesc {
+  font-size: var(--text-base);
+  color: var(--text-dim);
+  font-style: italic;
+  margin: 0;
+}
+
+/* Complete Overlay */
+.completeOverlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(212, 175, 55, 0.1);
+  border: 2px solid var(--text-gold);
+  padding: var(--spacing-2xl) 4rem;
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  color: var(--text-gold);
+  opacity: 0;
+  pointer-events: none;
+  text-shadow: 0 0 30px var(--glow-gold);
+  z-index: 10;
+}
+
+.completeOverlay.show {
+  animation: questComplete 1.5s ease forwards;
+}
+
+@keyframes questComplete {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.8);
+  }
+  20% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.05);
+  }
+  80% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}

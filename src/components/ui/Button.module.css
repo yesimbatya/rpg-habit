@@ -1,0 +1,79 @@
+.button {
+  font-family: var(--font-display);
+  letter-spacing: 0.1em;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-sm);
+}
+
+/* Sizes */
+.sm {
+  padding: var(--spacing-xs) var(--spacing-md);
+  font-size: var(--text-xs);
+}
+
+.md {
+  padding: var(--spacing-sm) var(--spacing-lg);
+  font-size: var(--text-sm);
+}
+
+.lg {
+  padding: var(--spacing-md) var(--spacing-xl);
+  font-size: var(--text-base);
+}
+
+/* Variants */
+.primary {
+  background: var(--text-gold);
+  color: var(--bg-dark);
+  border-color: var(--text-gold);
+}
+
+.primary:hover {
+  background: #e8c252;
+  border-color: #e8c252;
+}
+
+.secondary {
+  background: transparent;
+  color: var(--text-gold);
+  border-color: var(--border-gold);
+}
+
+.secondary:hover {
+  background: rgba(212, 175, 55, 0.1);
+}
+
+.ghost {
+  background: transparent;
+  color: var(--text-dim);
+  border-color: var(--border-dim);
+}
+
+.ghost:hover {
+  color: var(--text-cream);
+  border-color: var(--text-cream);
+}
+
+.danger {
+  background: transparent;
+  color: var(--accent-red);
+  border-color: var(--accent-red);
+}
+
+.danger:hover {
+  background: rgba(159, 74, 74, 0.1);
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

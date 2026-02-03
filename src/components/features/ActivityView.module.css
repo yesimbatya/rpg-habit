@@ -1,0 +1,113 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-lg);
+}
+
+.statCard {
+  text-align: center;
+  padding: var(--spacing-xl) !important;
+}
+
+.statValue {
+  font-family: var(--font-display);
+  font-size: var(--text-3xl);
+  font-weight: 600;
+  color: var(--text-gold);
+  text-shadow: 0 0 20px var(--glow-gold);
+}
+
+.statLabel {
+  font-family: var(--font-display);
+  font-size: var(--text-xs);
+  letter-spacing: 0.15em;
+  color: var(--text-dim);
+  margin-top: var(--spacing-sm);
+}
+
+.progressList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.progressItem {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.progressHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.progressName {
+  font-size: var(--text-md);
+  color: var(--text-cream);
+}
+
+.activityCount {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--text-dim);
+}
+
+.activityFeed {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.activityItem {
+  display: flex;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+  background: var(--bg-overlay);
+  border-left: 2px solid var(--border-dim);
+  transition: border-color var(--transition-fast);
+}
+
+.activityItem:hover {
+  border-color: var(--border-gold);
+}
+
+.activityIcon {
+  color: var(--text-gold);
+  font-size: var(--text-lg);
+}
+
+.activityContent {
+  flex: 1;
+}
+
+.activityMessage {
+  color: var(--text-cream);
+  margin: 0 0 var(--spacing-xs) 0;
+  font-size: var(--text-md);
+}
+
+.activityTime {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-dim);
+}
+
+@media (max-width: 900px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+}

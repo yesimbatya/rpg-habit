@@ -1,0 +1,61 @@
+.container {
+  background: var(--bg-dark);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.sm {
+  height: 3px;
+}
+
+.md {
+  height: 4px;
+}
+
+.lg {
+  height: 8px;
+  border-radius: var(--radius-md);
+}
+
+.fill {
+  height: 100%;
+  border-radius: inherit;
+}
+
+.animated {
+  transition: width var(--transition-slow);
+}
+
+/* Variants */
+.gold {
+  background: linear-gradient(90deg, var(--text-gold), #e8c252);
+}
+
+.ability {
+  background: linear-gradient(90deg, var(--accent-blue), var(--text-gold));
+}
+
+.weakness {
+  background: linear-gradient(90deg, var(--accent-orange), var(--accent-red));
+}
+
+.green {
+  background: linear-gradient(90deg, var(--accent-green), #6fbf6f);
+}
+
+.blue {
+  background: linear-gradient(90deg, var(--accent-blue), #6fa8cf);
+}
+
+/* Glow effect */
+.glow {
+  box-shadow: 0 0 20px var(--glow-gold);
+}
+
+.glow.weakness {
+  box-shadow: 0 0 20px var(--glow-red);
+}
+
+.glow.green {
+  box-shadow: 0 0 20px var(--glow-green);
+}
